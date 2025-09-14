@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Cody의 영어 교정 - 식사 후기</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark/Light Mode Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <div class="container">
+        <header>
+            <h1>20250914 - 1</h1>
+            <div class="fancy-underline"></div>
+        </header>
+
+        <main>
+            <div class="tabs card">
+                <input type="radio" id="tab1" name="tabs" class="tab-input" checked>
+                <input type="radio" id="tab2" name="tabs" class="tab-input">
+                <input type="radio" id="tab3" name="tabs" class="tab-input">
+                <input type="radio" id="tab4" name="tabs" class="tab-input">
+                <input type="radio" id="tab5" name="tabs" class="tab-input">
+                
+                <div class="tab-labels">
+                    <label for="tab1" class="tab-label">동사 시제</label>
+                    <label for="tab2" class="tab-label">단수 vs 복수</label>
+                    <label for="tab3" class="tab-label">단어 선택</label>
+                    <label for="tab4" class="tab-label">자연스러운 표현</label>
+                    <label for="tab5" class="tab-label">음식 표현</label>
+                </div>
+                
+                <!-- Tab 1: 동사의 시제 -->
+                <div class="tab-content tab-content-1" id="content1">
+                    <div class="language-comparison">
+                        <div class="language-card korean">
+                            <span class="language-label">원문</span>
+                            <div class="sentence">
+                                Today, I eat so many thing with my boyfriend.
+                            </div>
+                        </div>
+                            
+                        <div class="arrow-container">
+                            <div class="arrow">→</div>
+                        </div>
+                            
+                        <div class="language-card english">
+                            <span class="language-label">수정</span>
+                            <div class="sentence">
+                                Today, I ate so many things with my boyfriend.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-text">I eat</div>
+                            <span class="step-arrow">→</span>
+                            <div class="step-text">I ate</div>
+                        </div>
+                        <div class="step-note">이미 끝난 행동은 과거 시제를 사용해야 합니다!</div>
+                    </div>
+
+                    <div class="explanation-section">
+                        <h2 class="section-title">동사의 시제 (과거 vs 현재)</h2>
+                        <div class="explanation-content">
+                            <p>
+                                이미 오늘 있었던 일을 말하는데 현재 시제(eat)를 써버렸습니다.
+                            </p>
+                            
+                            <h3 class="explanation-title">1. <span class="highlight">핵심 규칙</span></h3>
+                            <p>
+                                이미 끝난 행동은 항상 과거 시제를 써야 합니다.
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">I eat → 나는 (습관적으로) 먹는다</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">I ate → 나는 (이미) 먹었다</span>
+                                </div>
+                            </div>
+
+                            <h3 class="explanation-title">2. 시제 구분하기</h3>
+                            <p>
+                                시간 표현에 따른 시제 선택:
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">Today, I ate lunch → 오늘 점심을 먹었다 (완료)</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">I usually eat lunch at 12 → 평소에 12시에 점심을 먹는다 (습관)</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">Yesterday, I ate Korean food → 어제 한식을 먹었다 (과거)</span>
+                                </div>
+                            </div>
+
+                            <div class="example">
+                                <div class="example-label">완전한 문장 예시:</div>
+                                <div class="example-item">
+                                    Today, I <span class="key-phrase">ate</span> so many delicious things with my boyfriend.
+                                    <br><span class="alternative">(오늘 남자친구와 맛있는 것들을 많이 먹었다.)</span>
+                                </div>
+                                <div class="example-item">
+                                    This morning, I <span class="key-phrase">had</span> breakfast at home.
+                                    <br><span class="alternative">(오늘 아침 집에서 아침을 먹었다.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: 단수 vs 복수 -->
+                <div class="tab-content tab-content-2" id="content2">
+                    <div class="language-comparison">
+                        <div class="language-card korean">
+                            <span class="language-label">원문</span>
+                            <div class="sentence">
+                                so many thing
+                            </div>
+                        </div>
+                        
+                        <div class="arrow-container">
+                            <div class="arrow">→</div>
+                        </div>
+                        
+                        <div class="language-card english">
+                            <span class="language-label">수정</span>
+                            <div class="sentence">
+                                so many things
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-text">so many thing</div>
+                            <span class="step-arrow">→</span>
+                            <div class="step-text">so many things</div>
+                        </div>
+                        <div class="step-note">-s를 붙이지 않아 복수가 빠졌습니다!</div>
+                    </div>
+
+                    <div class="explanation-section">
+                        <h2 class="section-title">단수 vs 복수</h2>
+                        <div class="explanation-content">
+                            <h3 class="explanation-title">1. <span class="highlight">핵심 규칙</span></h3>
+                            <p>
+                                "many" 뒤에는 항상 복수 명사를 사용해야 합니다.
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">many things → 많은 것들</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">many friends → 많은 친구들</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">many books → 많은 책들</span>
+                                </div>
+                            </div>
+
+                            <h3 class="explanation-title">2. 수량 표현과 복수형</h3>
+                            <p>
+                                수량을 나타내는 단어들과 함께 사용되는 명사들:
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">a few things → 몇 가지</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">several dishes → 여러 요리</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">some foods → 몇몇 음식</span>
+                                </div>
+                            </div>
+
+                            <div class="example">
+                                <div class="example-label">복수형 예문:</div>
+                                <div class="example-item">
+                                    We ate <span class="key-phrase">many delicious things</span> at the restaurant.
+                                    <br><span class="alternative">(우리는 식당에서 맛있는 것들을 많이 먹었다.)</span>
+                                </div>
+                                <div class="example-item">
+                                    He cooked <span class="key-phrase">several Korean dishes</span> for me.
+                                    <br><span class="alternative">(그는 나를 위해 한국 요리 여러 개를 만들어 주었다.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: 단어 선택 -->
+                <div class="tab-content tab-content-3" id="content3">
+                    <div class="language-comparison">
+                        <div class="language-card korean">
+                            <span class="language-label">원문</span>
+                            <div class="sentence">
+                                That was so yum.
+                            </div>
+                        </div>
+                        
+                        <div class="arrow-container">
+                            <div class="arrow">→</div>
+                        </div>
+                        
+                        <div class="language-card english">
+                            <span class="language-label">수정</span>
+                            <div class="sentence">
+                                It was so delicious. / It was really tasty.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explanation-section">
+                        <h2 class="section-title">단어 선택 / 자연스러운 표현</h2>
+                        <div class="explanation-content">
+                            <h3 class="explanation-title">1. <span class="highlight">"yum" 문제점</span></h3>
+                            <p>
+                                "so yum"은 아기 말투처럼 들립니다. 원어민은 보통 더 성숙한 표현을 사용합니다.
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">delicious → 맛있는</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">tasty → 맛있는</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">really good → 정말 좋은</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">amazing → 놀라운</span>
+                                </div>
+                            </div>
+
+                            <h3 class="explanation-title">2. 성인스러운 맛 표현</h3>
+                            <p>
+                                음식의 맛을 더 구체적이고 성숙하게 표현하는 방법:
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">It was incredibly flavorful → 정말 풍미가 좋았다</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">It tasted fantastic → 맛이 환상적이었다</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">It was absolutely delicious → 정말 맛있었다</span>
+                                </div>
+                            </div>
+
+                            <div class="example">
+                                <div class="example-label">자연스러운 표현 예문:</div>
+                                <div class="example-item">
+                                    The kimchi jeyuk he made was <span class="key-phrase">absolutely delicious</span>.
+                                    <br><span class="alternative">(그가 만든 김치제육이 정말 맛있었다.)</span>
+                                </div>
+                                <div class="example-item">
+                                    Everything was <span class="key-phrase">really tasty</span> and well-seasoned.
+                                    <br><span class="alternative">(모든 것이 정말 맛있고 양념이 잘 되어 있었다.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4: 더 자연스러운 대답 -->
+                <div class="tab-content tab-content-4" id="content4">
+                    <div class="language-comparison">
+                        <div class="language-card korean">
+                            <span class="language-label">원문</span>
+                            <div class="sentence">
+                                It was so good.
+                            </div>
+                        </div>
+                        
+                        <div class="arrow-container">
+                            <div class="arrow">→</div>
+                        </div>
+                        
+                        <div class="language-card english">
+                            <span class="language-label">수정</span>
+                            <div class="sentence">
+                                It was really good. / It was great.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explanation-section">
+                        <h2 class="section-title">더 자연스러운 대답</h2>
+                        <div class="explanation-content">
+                            <h3 class="explanation-title">1. <span class="highlight">"so" vs "really"</span></h3>
+                            <p>
+                                "so good"도 틀린 건 아니지만, "really good"이나 "great"이 더 매끄럽게 들립니다.
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">really good → 정말 좋은</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">great → 훌륭한</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">fantastic → 환상적인</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">excellent → 훌륭한</span>
+                                </div>
+                            </div>
+
+                            <h3 class="explanation-title">2. 긍정적 반응 표현하기</h3>
+                            <p>
+                                음식이나 경험에 대한 자연스러운 긍정 표현들:
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">It was amazing! → 정말 놀라웠어!</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">I loved it! → 정말 좋았어!</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">It turned out perfect! → 완벽하게 나왔어!</span>
+                                </div>
+                            </div>
+
+                            <div class="example">
+                                <div class="example-label">자연스러운 반응 예문:</div>
+                                <div class="example-item">
+                                    The food was <span class="key-phrase">really good</span>. I loved every bite!
+                                    <br><span class="alternative">(음식이 정말 좋았어. 한 입 한 입이 모두 맛있었어!)</span>
+                                </div>
+                                <div class="example-item">
+                                    Everything he cooked was <span class="key-phrase">fantastic</span>. I'm so lucky!
+                                    <br><span class="alternative">(그가 만든 모든 것이 환상적이었어. 정말 운이 좋아!)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    
+                <!-- Tab 5: 음식 표현의 명확성 -->
+                <div class="tab-content tab-content-5" id="content5">
+                    <div class="language-comparison">
+                        <div class="language-card korean">
+                            <span class="language-label">원문</span>
+                            <div class="sentence">
+                                He made Kimchi 제육 for me.
+                            </div>
+                        </div>
+                        
+                        <div class="arrow-container">
+                            <div class="arrow">→</div>
+                        </div>
+                        
+                        <div class="language-card english">
+                            <span class="language-label">수정</span>
+                            <div class="sentence">
+                                He made kimchi jeyuk (spicy pork) for me.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explanation-section">
+                        <h2 class="section-title">음식 표현의 명확성</h2>
+                        <div class="explanation-content">
+                            <h3 class="explanation-title">1. <span class="highlight">한국어-영어 혼용 문제</span></h3>
+                            <p>
+                                한국어와 영어를 섞어서 설명 없이 쓰면 한국 음식을 모르는 사람은 이해하기 어렵습니다.
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">kimchi jeyuk (spicy pork) → 김치제육 (매운 돼지고기)</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">bulgogi (marinated beef) → 불고기 (양념한 소고기)</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">bibimbap (mixed rice) → 비빔밥 (섞은 밥)</span>
+                                </div>
+                            </div>
+
+                            <h3 class="explanation-title">2. 음식 설명하기</h3>
+                            <p>
+                                영어로 말할 때는 음식 이름을 영어로 짧게 설명을 덧붙여주면 좋습니다:
+                            </p>
+                            <div class="phrase-list">
+                                <div class="phrase-item">
+                                    <span class="key-phrase">Korean BBQ → 한국식 바베큐</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">spicy stir-fried pork → 매운 돼지고기 볶음</span>
+                                </div>
+                                <div class="phrase-item">
+                                    <span class="key-phrase">fermented cabbage → 발효 양배추</span>
+                                </div>
+                            </div>
+
+                            <div class="example">
+                                <div class="example-label">명확한 음식 설명 예문:</div>
+                                <div class="example-item">
+                                    He made <span class="key-phrase">kimchi jeyuk (spicy pork stir-fry with fermented cabbage)</span> for me.
+                                    <br><span class="alternative">(그는 나를 위해 김치제육(발효 양배추와 매운 돼지고기 볶음)을 만들어 주었다.)</span>
+                                </div>
+                                <div class="example-item">
+                                    We had <span class="key-phrase">Korean BBQ (grilled marinated meat)</span> for dinner.
+                                    <br><span class="alternative">(우리는 저녁에 한국식 바베큐(양념한 구운 고기)를 먹었다.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <a href="/index.html" class="home-button">홈으로가기</a>
+        </footer>
+    </div>
+    <script>
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('themeToggle');
+        const body = document.body;
+
+        // Check for saved theme preference or default to 'light'
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        body.setAttribute('data-theme', currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        });
+    </script>
+</body>
+</html>
